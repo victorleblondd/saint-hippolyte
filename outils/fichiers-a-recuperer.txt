@@ -1,0 +1,29 @@
+# Fichiers que GitHub va chercher automatiquement et ajouter au site
+# (programme : outils/recuperer_fichiers.py, lancé par .github/workflows/recuperer-fichiers.yml).
+#
+# Une ligne par fichier :
+#   adresse-source   chemin-dans-le-site   [largeur maximale]   [rognage en bas, en %]   [rognage à gauche, en %]   [qualité JPEG]
+# - Si le chemin se termine par .pdf et que la source est une image (affiche), elle est convertie en PDF A4.
+#   Plusieurs images séparées par « | » (sans espace) donnent un PDF de plusieurs pages.
+# - Pour une photo .jpg : la troisième colonne donne la largeur maximale, la quatrième et la cinquième
+#   (facultatives) la part retirée en bas et à gauche de la photo, la sixième (facultative) la qualité.
+# - Un fichier déjà présent dans le site n'est jamais téléchargé une deuxième fois.
+
+# ----- Photos (Wikimedia Commons) -----
+
+# Accueil : l'église Saint-Hippolyte, côté sud, en juillet 2016 (Olive Titus, domaine public) ;
+# une version réduite sert aux téléphones
+https://upload.wikimedia.org/wikipedia/commons/9/9d/Eglise_Saint-Hippolyte%2C_Saint_Hippolyte%2C_Cantal.jpg  assets/images/eglise-saint-hippolyte.jpg  1800  0  0  74
+https://upload.wikimedia.org/wikipedia/commons/9/9d/Eglise_Saint-Hippolyte%2C_Saint_Hippolyte%2C_Cantal.jpg  assets/images/eglise-saint-hippolyte-1000.jpg  1000  0  0  74
+
+# Accueil et page Découvrir : la vallée de la Petite Rhue (Père Igor, CC BY-SA 4.0)
+https://upload.wikimedia.org/wikipedia/commons/0/0a/Petite_Rhue_vall%C3%A9e_Saint-Hippolyte.jpg  assets/images/vallee-de-la-petite-rhue.jpg  1800  0  0  70
+https://upload.wikimedia.org/wikipedia/commons/0/0a/Petite_Rhue_vall%C3%A9e_Saint-Hippolyte.jpg  assets/images/vallee-de-la-petite-rhue-1000.jpg  1000  0  0  72
+
+# Page Découvrir : le chevet de l'église et la nef (Vif15, CC BY-SA 4.0)
+https://upload.wikimedia.org/wikipedia/commons/b/b7/%C3%89glise_de_Saint_Hippolyte.jpg  assets/images/eglise-chevet.jpg  1400  0  0  78
+https://upload.wikimedia.org/wikipedia/commons/6/6f/Nef_de_l%27%C3%A9glise_de_Saint_Hippolyte.jpg  assets/images/eglise-nef.jpg  800  0  0  78
+
+# Page Découvrir : cartes postales anciennes de la Font-Sainte (domaine public)
+https://upload.wikimedia.org/wikipedia/commons/4/43/Cantal_Notre-Dame_de_La_Font-Sainte.jpg  assets/images/font-sainte-fete-des-bergers.jpg  1120  0  0  82
+https://upload.wikimedia.org/wikipedia/commons/2/27/Oratoire_ND_de_la_Font-Sainte.jpg  assets/images/font-sainte-oratoire.jpg  707  0  0  85
