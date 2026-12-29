@@ -5,7 +5,8 @@
 - Une photo peut être réduite à une largeur maximale (troisième colonne)
   et rognée en bas d'un pourcentage de sa hauteur (quatrième colonne, facultative)
   ou à gauche d'un pourcentage de sa largeur (cinquième colonne, facultative) ;
-  la sixième colonne (facultative) règle la qualité JPEG, de 1 à 95 (82 par défaut).
+  la sixième colonne (facultative) règle la qualité JPEG, de 1 à 95 (82 par défaut) ;
+  la septième (facultative) rogne la photo à droite d'un pourcentage de sa largeur.
 - Un fichier déjà présent n'est jamais retéléchargé.
 
 Lancé automatiquement par GitHub (.github/workflows/recuperer-fichiers.yml).
@@ -29,13 +30,15 @@ def telecharger(url):
         return reponse.read()
 
 
-def en_jpeg(donnees, largeur_max=None, rognage_bas=0, rognage_gauche=0, qualite=82):
+def en_jpeg(donnees, largeur_max=None, rognage_bas=0, rognage_gauche=0, qualite=82, rognage_droite=0):
     image = ImageOps.exif_transpose(Image.open(io.BytesIO(donnees))).convert("RGB")
     if rognage_bas:
         hauteur = image.height - round(image.height * rognage_bas / 100)
         image = image.crop((0, 0, image.width, hauteur))
-    if rognage_gauche:
-        image = image.crop((round(image.width * rognage_gauche / 100), 0, image.width, image.height))
+    if rognage_gauche or rognage_droite:
+        gauche = round(image.width * rognage_gauche / 100)
+        droite = image.width - round(image.width * rognage_droite / 100)
+        image = image.crop((gauche, 0, droite, image.height))
     if largeur_max and image.width > largeur_max:
         hauteur = round(image.height * largeur_max / image.width)
         image = image.resize((largeur_max, hauteur), Image.LANCZOS)
@@ -52,14 +55,14 @@ def en_pdf(liste):
     return img2pdf.convert(images, layout_fun=mise_en_page)
 
 
-def recuperer(source, destination, largeur, rognage_bas, rognage_gauche, qualite):
+def recuperer(source, destination, largeur, rognage_bas, rognage_gauche, qualite, rognage_droite):
     adresses = source.split("|")
     if destination.lower().endswith(".pdf"):
         donnees = en_pdf([telecharger(adresse) for adresse in adresses])
     else:
         donnees = telecharger(adresses[0])
         if destination.lower().endswith((".jpg", ".jpeg")):
-            donnees = en_jpeg(donnees, largeur, rognage_bas, rognage_gauche, qualite)
+            donnees = en_jpeg(donnees, largeur, rognage_bas, rognage_gauche, qualite, rognage_droite)
     os.makedirs(os.path.dirname(destination) or ".", exist_ok=True)
     with open(destination, "wb") as fichier:
         fichier.write(donnees)
@@ -79,11 +82,12 @@ def main():
             rognage_bas = float(morceaux[3]) if len(morceaux) > 3 else 0
             rognage_gauche = float(morceaux[4]) if len(morceaux) > 4 else 0
             qualite = int(morceaux[5]) if len(morceaux) > 5 else 82
+            rognage_droite = float(morceaux[6]) if len(morceaux) > 6 else 0
             if os.path.exists(destination):
                 print(f"Déjà présent : {destination}")
                 continue
             try:
-                recuperer(source, destination, largeur, rognage_bas, rognage_gauche, qualite)
+                recuperer(source, destination, largeur, rognage_bas, rognage_gauche, qualite, rognage_droite)
                 ajoutes += 1
             except Exception as erreur:  # un fichier en échec ne bloque pas les autres
                 print(f"::warning::Échec pour {destination} : {erreur}")
