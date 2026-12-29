@@ -12,15 +12,17 @@
 # ----- Photos (Wikimedia Commons) -----
 
 # Accueil : l'église Saint-Hippolyte, côté nord, après la réfection du toit (Vif15, CC BY-SA 4.0) ;
-# la version de 1 000 pixels sert aux téléphones
+# la version « portrait », recadrée autour du clocher, sert aux téléphones
 https://upload.wikimedia.org/wikipedia/commons/b/b7/%C3%89glise_de_Saint_Hippolyte.jpg  assets/images/eglise-cote-nord.jpg  1800  0  0  74
-https://upload.wikimedia.org/wikipedia/commons/b/b7/%C3%89glise_de_Saint_Hippolyte.jpg  assets/images/eglise-cote-nord-1200.jpg  1200  0  0  74
+https://upload.wikimedia.org/wikipedia/commons/b/b7/%C3%89glise_de_Saint_Hippolyte.jpg  assets/images/eglise-cote-nord-portrait.jpg  900  0  47  74  13
 
-# Accueil et page Découvrir : la vallée de la Petite Rhue (Père Igor, CC BY-SA 4.0)
+# Accueil et page Découvrir : la vallée de la Petite Rhue (Père Igor, CC BY-SA 4.0) ;
+# version réduite pour les cartes, version « portrait » pour les téléphones
 https://upload.wikimedia.org/wikipedia/commons/0/0a/Petite_Rhue_vall%C3%A9e_Saint-Hippolyte.jpg  assets/images/vallee-de-la-petite-rhue.jpg  1800  0  0  70
 https://upload.wikimedia.org/wikipedia/commons/0/0a/Petite_Rhue_vall%C3%A9e_Saint-Hippolyte.jpg  assets/images/vallee-de-la-petite-rhue-1000.jpg  1000  0  0  72
+https://upload.wikimedia.org/wikipedia/commons/0/0a/Petite_Rhue_vall%C3%A9e_Saint-Hippolyte.jpg  assets/images/vallee-de-la-petite-rhue-portrait.jpg  900  0  24  70  24
 
-# Page Découvrir : l'église, côté sud (Olive Titus, domaine public), et la nef (Vif15, CC BY-SA 4.0)
+# Accueil et page Découvrir : l'église, côté sud (Olive Titus, domaine public), et la nef (Vif15, CC BY-SA 4.0)
 https://upload.wikimedia.org/wikipedia/commons/9/9d/Eglise_Saint-Hippolyte%2C_Saint_Hippolyte%2C_Cantal.jpg  assets/images/eglise-cote-sud.jpg  1000  0  0  76
 https://upload.wikimedia.org/wikipedia/commons/6/6f/Nef_de_l%27%C3%A9glise_de_Saint_Hippolyte.jpg  assets/images/eglise-nef.jpg  800  0  0  78
 
