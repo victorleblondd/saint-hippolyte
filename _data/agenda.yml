@@ -1,0 +1,34 @@
+# =====================================================================
+#  AGENDA : LES PROCHAINS RENDEZ-VOUS
+#  Dans l'ordre chronologique (le plus proche en haut).
+#  Un rendez-vous disparaît tout seul du site le lendemain de son dernier jour.
+#  La rubrique « À ne pas manquer » de l'accueil n'apparaît que s'il y a des rendez-vous à venir.
+#
+#  - date: "AAAA-MM-JJ"          premier jour
+#    fin: "AAAA-MM-JJ"           facultatif : dernier jour (si plusieurs jours)
+#    quand: "Samedi 17 octobre"  la date, telle qu'elle s'affiche
+#    heure: "14 h"               facultatif
+#    titre: "Nom du rendez-vous"
+#    detail: "Une phrase."       facultatif
+#    lieu: "Place de l'Église"   facultatif
+#    lien: "/vie-locale/"        facultatif : page du site qui en parle
+#
+#  Quand il n'y a plus aucun rendez-vous, remplacer toute la liste par une ligne :  []
+#
+#  Source des deux premiers rendez-vous : agenda 2026-2027 du diocèse de Saint-Flour (diocese15.fr).
+#  La date de la Dévalade 2027 (fin septembre) n'est pas encore annoncée.
+# =====================================================================
+
+- date: "2027-05-17"
+  quand: "Lundi 17 mai 2027"
+  titre: "La Montade"
+  detail: "La statue de Notre-Dame de la Font-Sainte quitte l'église du village pour passer l'été au sanctuaire, dans les estives."
+  lieu: "Saint-Hippolyte et la Font-Sainte"
+  lien: "/decouvrir/#font-sainte"
+
+- date: "2027-08-19"
+  quand: "Jeudi 19 août 2027"
+  titre: "La fête des bergers"
+  detail: "Le grand rendez-vous de l'été au sanctuaire."
+  lieu: "La Font-Sainte"
+  lien: "/decouvrir/#font-sainte"

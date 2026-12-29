@@ -1,0 +1,32 @@
+# Coordonnées et horaires de la mairie — utilisés dans l'en-tête, le pied de page et les pages.
+# Modifier ici une seule fois : tout le site se met à jour.
+# Sources : annuaire de l'administration Service-Public (fiche « Mairie - Saint-Hippolyte »,
+# modifiée le 27 octobre 2026) ; le site actuel de la commune donne les mêmes informations.
+
+nom: "Mairie de Saint-Hippolyte"
+adresse_ligne1: "3 rue du Puy-Mary"
+adresse_ligne2: "15400 Saint-Hippolyte"
+telephone: "04 71 78 93 48"
+telephone_lien: "+33471789348"
+email: "mairie.sthippolyte@wanadoo.fr"
+
+# Horaires d'ouverture du secrétariat de mairie
+# (champs facultatifs : matin, apres_midi ; ferme: true pour un jour de fermeture)
+horaires_court: "le mardi matin et le jeudi"
+horaires_note: "Fermée le lundi, le mardi après-midi, le mercredi, le vendredi, le samedi et le dimanche."
+horaires:
+  - jour: Lundi
+    ferme: true
+  - jour: Mardi
+    matin: "8 h 30 – 12 h 30"
+  - jour: Mercredi
+    ferme: true
+  - jour: Jeudi
+    matin: "8 h 30 – 12 h 30"
+    apres_midi: "13 h 30 – 17 h 30"
+  - jour: Vendredi
+    ferme: true
+  - jour: Samedi
+    ferme: true
+  - jour: Dimanche
+    ferme: true

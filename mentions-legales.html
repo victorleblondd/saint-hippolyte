@@ -1,0 +1,71 @@
+---
+title: "Mentions légales"
+permalink: /mentions-legales/
+description: "Mentions légales, sources, crédits, données personnelles et accessibilité du site de la commune de Saint-Hippolyte (Cantal)."
+---
+{%- assign m = site.data.mairie -%}
+<div class="texte-legal">
+  <section class="bloc" aria-labelledby="titre-editeur">
+    <h2 id="titre-editeur">Éditeur du site</h2>
+    {%- if site.proposition %}
+    <p>Ce site est une <strong>proposition de nouveau site</strong> pour la commune de Saint-Hippolyte, présentée à la mairie. Il n'est pas, à ce stade, le site officiel de la commune&nbsp;: celui-ci reste <a href="{{ site.site_officiel_actuel }}">sainthippolyte15.fr</a>.</p>
+    <p>Auteur de la proposition et directeur de la publication&nbsp;: Victor Leblond.</p>
+    <p>Pour toute démarche, adressez-vous à la mairie de Saint-Hippolyte&nbsp;: {{ m.adresse_ligne1 }}, {{ m.adresse_ligne2 }} · téléphone&nbsp;: <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> · courriel&nbsp;: <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>.</p>
+    {%- else %}
+    <p>Commune de Saint-Hippolyte<br>{{ m.nom }}, {{ m.adresse_ligne1 }}, {{ m.adresse_ligne2 }}<br>Téléphone&nbsp;: <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> · Courriel&nbsp;: <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a></p>
+    <p>Directeur de la publication&nbsp;: Victor Leblond.</p>
+    {%- endif %}
+  </section>
+
+  <section class="bloc" aria-labelledby="titre-hebergement">
+    <h2 id="titre-hebergement">Hébergement</h2>
+    <p>GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA&nbsp;94107, États-Unis.</p>
+  </section>
+
+  <section class="bloc" aria-labelledby="titre-sources">
+    <h2 id="titre-sources">Sources des contenus</h2>
+    <p>Informations relevées les 29 et 30&nbsp;décembre&nbsp;2026.</p>
+    <ul>
+      <li>L'annuaire de l'administration Service-Public (fiche modifiée le 27&nbsp;octobre&nbsp;2026) et la mairie, pour les coordonnées et les horaires&nbsp;; le site actuel de la commune (<a href="{{ site.site_officiel_actuel }}">sainthippolyte15.fr</a>), pour la salle de la mairie, les points de collecte des déchets, les associations, les fermes et le four de Rastoul.</li>
+      <li>Le Répertoire national des élus (ministère de l'Intérieur, version du 20&nbsp;novembre&nbsp;2026), pour le conseil municipal et le conseil communautaire&nbsp;; la base nationale des intercommunalités (Banatic), pour les groupements dont la commune est membre&nbsp;; le Géoportail de l'urbanisme, pour les règles d'urbanisme.</li>
+      <li>L'Insee, pour la population (96&nbsp;habitants, population municipale 2025) et le calendrier du recensement&nbsp;; le Journal officiel, pour les associations.</li>
+      <li>L'API Découpage administratif (geo.api.gouv.fr), pour la superficie&nbsp;; l'IGN, pour l'altitude du bourg et le profil de la randonnée&nbsp;; Wikipédia, pour les altitudes extrêmes, les hameaux et le nom occitan.</li>
+      <li>La préfecture du Cantal, pour l'arrêté sur les prospections botaniques et les équipements d'hiver&nbsp;; le Conseil départemental du Cantal (Inforoute&nbsp;15), pour l'état des routes.</li>
+      <li>Le ministère de la Santé (contrôle sanitaire de l'eau, base Hub'Eau), pour l'eau potable&nbsp;; VigiEau, le site de l'État, pour les restrictions liées à la sécheresse.</li>
+      <li>Le ministère de la Culture, pour l'église (notice Mérimée <a href="https://pop.culture.gouv.fr/notice/merimee/PA00093641" rel="noopener">PA00093641</a>), son garde-corps et ses cloches (base Palissy, PM15000432 et PM15000433) et le sanctuaire de la Font-Sainte (<a href="https://pop.culture.gouv.fr/notice/merimee/PA15000061" rel="noopener">PA15000061</a>).</li>
+      <li>Déribier du Châtelet, <cite>Dictionnaire statistique, ou Histoire, description et statistique du département du Cantal</cite>, 1855, p.&nbsp;188 (la légende des pois) et p.&nbsp;466-468 (la commune)&nbsp;; Émile Amé, <cite>Dictionnaire topographique du département du Cantal</cite>, 1897, pour l'histoire de la commune.</li>
+      <li>L'agenda 2026-2027 du diocèse de Saint-Flour, pour les dates de la Montade et de la fête des bergers.</li>
+      <li>Cantal Destination et l'office de tourisme Destination Haut Cantal, pour la Font-Sainte, les randonnées, la croix de Ribeyrolles, les producteurs, la chambre d'hôtes et le bureau de Riom-ès-Montagnes&nbsp;; Gîtes de France, pour les gîtes.</li>
+      <li>La communauté de communes du Pays Gentiane, pour France Services, le CLIC, le Relais petite enfance, la déchetterie et le transport à la demande&nbsp;; l'annuaire de l'éducation, pour les écoles et le collège&nbsp;; Santé.fr, pour la pharmacie&nbsp;; Service-Public, pour la gendarmerie.</li>
+    </ul>
+  </section>
+
+  <section class="bloc" aria-labelledby="titre-credits">
+    <h2 id="titre-credits">Crédits</h2>
+    <p>Photographie de l'église, côté nord (accueil)&nbsp;: Vif15, <a href="https://commons.wikimedia.org/wiki/File:%C3%89glise_de_Saint_Hippolyte.jpg" rel="noopener">Wikimedia Commons</a>, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="noopener">CC BY-SA 4.0</a>, image réduite, et recadrée sur téléphone.</p>
+    <p>Photographie de la nef (accueil et page Découvrir)&nbsp;: Vif15, <a href="https://commons.wikimedia.org/wiki/File:Nef_de_l%27%C3%A9glise_de_Saint_Hippolyte.jpg" rel="noopener">Wikimedia Commons</a>, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="noopener">CC BY-SA 4.0</a>, image réduite.</p>
+    <p>Photographie de l'église, côté sud (accueil et page Découvrir)&nbsp;: Olive Titus, <a href="https://commons.wikimedia.org/wiki/File:Eglise_Saint-Hippolyte,_Saint_Hippolyte,_Cantal.jpg" rel="noopener">Flickr, via Wikimedia Commons</a>, domaine public, image réduite.</p>
+    <p>Photographie de la vallée de la Petite Rhue (accueil et page Découvrir)&nbsp;: Père Igor, <a href="https://commons.wikimedia.org/wiki/File:Petite_Rhue_vall%C3%A9e_Saint-Hippolyte.jpg" rel="noopener">Wikimedia Commons</a>, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="noopener">CC BY-SA 4.0</a>, image réduite, et recadrée sur téléphone.</p>
+    <p>Cartes postales anciennes de la Font-Sainte (page Découvrir)&nbsp;: <a href="https://commons.wikimedia.org/wiki/File:Cantal_Notre-Dame_de_La_Font-Sainte.jpg" rel="noopener">«&nbsp;Le repas des petits bergers&nbsp;»</a> et <a href="https://commons.wikimedia.org/wiki/File:Oratoire_ND_de_la_Font-Sainte.jpg" rel="noopener">l'oratoire</a>, auteurs inconnus, Wikimedia Commons, domaine public, images rognées aux bords.</p>
+    <p>Blason du Cantal&nbsp;: dessin de Gretaz et contributeurs, <a href="https://commons.wikimedia.org/wiki/File:Blason_d%C3%A9partement_fr_Cantal.svg" rel="noopener">Wikimedia Commons</a>, licence <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr" rel="noopener">CC BY-SA 3.0</a>, image adaptée.</p>
+  </section>
+
+  <section class="bloc" id="donnees" aria-labelledby="titre-donnees">
+    <h2 id="titre-donnees">Données personnelles</h2>
+    <p>Ce site ne comporte ni formulaire, ni cookie, ni outil de mesure d'audience. L'hébergeur peut enregistrer des données techniques de connexion, comme l'adresse IP, pour assurer la sécurité du service.</p>
+    <p>Pour toute question, contactez la mairie.</p>
+  </section>
+
+  <section class="bloc" id="accessibilite" aria-labelledby="titre-accessibilite">
+    <h2 id="titre-accessibilite">Accessibilité</h2>
+    {%- if site.proposition %}
+    <p>Une fois adopté par la commune, ce site devra être rendu accessible, conformément à l'article&nbsp;47 de la loi n°&nbsp;2005-102 du 11&nbsp;février&nbsp;2005.</p>
+    {%- else %}
+    <p>La commune de Saint-Hippolyte s'engage à rendre son site accessible, conformément à l'article&nbsp;47 de la loi n°&nbsp;2005-102 du 11&nbsp;février&nbsp;2005.</p>
+    {%- endif %}
+    <p><strong>État de conformité&nbsp;: non conforme.</strong> Aucun audit de conformité au référentiel général d'amélioration de l'accessibilité (RGAA) n'a encore été réalisé.</p>
+    <p>Le document publié en PDF est aussi donné en texte, sur la page <a href="{{ '/affichage-legal/' | relative_url }}">Affichage légal</a>, et le profil de la randonnée en tableau, sur la page <a href="{{ '/decouvrir/' | relative_url }}#randonnees">Découvrir</a>.</p>
+    <p>Si vous n'arrivez pas à accéder à un contenu, contactez la mairie au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>&nbsp;: il vous sera transmis sous une autre forme.</p>
+    <p>Si vous n'obtenez pas de réponse satisfaisante, vous pouvez saisir le <a href="https://www.defenseurdesdroits.fr" rel="noopener">Défenseur des droits</a>.</p>
+  </section>
+</div>

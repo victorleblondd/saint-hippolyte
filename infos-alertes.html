@@ -1,0 +1,87 @@
+---
+title: "Infos & Alertes"
+permalink: /infos-alertes/
+chapo: "Les informations utiles à la vie de la commune, de la plus récente à la plus ancienne."
+description: "Infos et alertes à Saint-Hippolyte (Cantal) : population officielle, services du Pays Gentiane à Riom-ès-Montagnes, arrêtés préfectoraux, eau, travaux et informations importantes."
+---
+{%- assign tous = site.data.infos_alertes -%}
+{%- assign m = site.data.mairie -%}
+{%- assign n_alertes = 0 -%}{%- assign n_eau = 0 -%}{%- assign n_travaux = 0 -%}{%- assign n_vie = 0 -%}
+{%- for it in tous -%}
+  {%- if it.type == "alerte" -%}{%- assign n_alertes = n_alertes | plus: 1 -%}{%- endif -%}
+  {%- if it.theme == "eau" -%}{%- assign n_eau = n_eau | plus: 1 -%}{%- endif -%}
+  {%- if it.theme == "travaux" -%}{%- assign n_travaux = n_travaux | plus: 1 -%}{%- endif -%}
+  {%- if it.theme == "vie" -%}{%- assign n_vie = n_vie | plus: 1 -%}{%- endif -%}
+{%- endfor -%}
+{%- comment -%} Les filtres n'apparaissent qu'à partir de deux catégories différentes {%- endcomment -%}
+{%- assign categories = 0 -%}
+{%- if n_alertes > 0 -%}{%- assign categories = categories | plus: 1 -%}{%- endif -%}
+{%- if n_eau > 0 -%}{%- assign categories = categories | plus: 1 -%}{%- endif -%}
+{%- if n_travaux > 0 -%}{%- assign categories = categories | plus: 1 -%}{%- endif -%}
+{%- if n_vie > 0 -%}{%- assign categories = categories | plus: 1 -%}{%- endif -%}
+<div class="grille-asymetrique">
+  <div>
+    {%- if tous.size > 0 %}
+    {%- if categories > 1 %}
+    <ul class="filtres" data-filtres hidden aria-label="Filtrer les avis">
+      <li><button type="button" data-filtre="tout" aria-pressed="true">Tous <span class="nombre">{{ tous.size }}</span></button></li>
+      {%- if n_alertes > 0 %}
+      <li><button type="button" data-filtre="alerte" aria-pressed="false">Alertes <span class="nombre">{{ n_alertes }}</span></button></li>
+      {%- endif %}
+      {%- if n_eau > 0 %}
+      <li><button type="button" data-filtre="eau" aria-pressed="false">Eau <span class="nombre">{{ n_eau }}</span></button></li>
+      {%- endif %}
+      {%- if n_travaux > 0 %}
+      <li><button type="button" data-filtre="travaux" aria-pressed="false">Travaux et circulation <span class="nombre">{{ n_travaux }}</span></button></li>
+      {%- endif %}
+      {%- if n_vie > 0 %}
+      <li><button type="button" data-filtre="vie" aria-pressed="false">Services et vie locale <span class="nombre">{{ n_vie }}</span></button></li>
+      {%- endif %}
+    </ul>
+    {%- endif %}
+    <div class="liste-avis">
+      {%- assign mois_courant = "" -%}
+      {%- for it in tous -%}
+      {%- assign mois_item = it.date | slice: 0, 7 -%}
+      {%- if mois_item != mois_courant %}
+      <h2 class="mois">{% include date-fr.html date=it.date mois_seul=true %}</h2>
+      {%- assign mois_courant = mois_item -%}
+      {%- endif %}
+      {% include avis.html item=it %}
+      {%- endfor %}
+      <p class="aucun-resultat" data-aucun-resultat hidden>Aucun avis dans cette catégorie.</p>
+      <p class="visuellement-cache" role="status" data-statut-filtres></p>
+    </div>
+    {%- else %}
+    <div class="liste-avis">
+      <p class="aucun-resultat">Aucun avis n'est publié pour le moment. Les avis de la mairie (coupures d'eau ou d'électricité, travaux, animations, informations importantes) seront publiés sur cette page, du plus récent au plus ancien.</p>
+    </div>
+    {%- endif %}
+  </div>
+  <aside class="pile-laterale" aria-label="À propos de ces informations, sécheresse et signalements">
+    {%- assign s = site.data.secheresse %}
+    {%- if s.actif %}
+    <div class="panneau panneau--alerte">
+      <h2 class="h3-like">Sécheresse : restrictions d'eau</h2>
+      <p>La commune est placée au <strong>{{ s.niveau_libelle }}</strong> ({{ s.arrete }}) : les usages de l'eau sont strictement limités.</p>
+      <p>Le détail des mesures pour votre adresse : <a href="https://vigieau.gouv.fr/" rel="noopener"><strong>vigieau.gouv.fr</strong></a>.</p>
+      <p><a class="lien-fleche" href="{{ '/vie-pratique/' | relative_url }}#secheresse">{% include fleche.html texte="En savoir plus" %}</a></p>
+    </div>
+    {%- endif %}
+    {%- if site.proposition %}
+    <div class="panneau">
+      <h2 class="h3-like">D'où viennent ces informations&nbsp;?</h2>
+      <p>De l'Insee, de la communauté de communes et de la préfecture, comme l'indique chaque publication. Si la commune adopte ce site, la mairie y publiera ses propres avis&nbsp;: coupures d'eau, travaux, réunions, animations.</p>
+    </div>
+    {%- endif %}
+    <div class="panneau panneau--info">
+      <h2 class="h3-like">Un problème sur la commune&nbsp;?</h2>
+      <p>Fuite d'eau, voirie abîmée, éclairage public en panne&nbsp;: prévenez la mairie au <a href="tel:{{ m.telephone_lien }}"><strong>{{ m.telephone }}</strong></a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>.</p>
+    </div>
+    <div class="panneau">
+      <h2 class="h3-like">Les documents officiels</h2>
+      <p>Arrêtés, délibérations, comptes rendus&nbsp;: les documents officiels se consultent dans l'affichage légal.</p>
+      <p><a class="lien-fleche" href="{{ '/affichage-legal/' | relative_url }}">{% include fleche.html texte="Affichage légal" %}</a></p>
+    </div>
+  </aside>
+</div>

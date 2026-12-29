@@ -1,0 +1,217 @@
+---
+title: "Vie pratique"
+permalink: /vie-pratique/
+chapo: "Urgences et santé, eau potable, déchets, routes en hiver, école, transport et fibre optique&nbsp;: les informations utiles au quotidien."
+description: "Vie pratique à Saint-Hippolyte (Cantal) : numéros d'urgence, pharmacie, eau potable, tri et déchetterie du Pays Gentiane, équipements d'hiver obligatoires, écoles de Cheylade et de Riom-ès-Montagnes, transport à la demande et fibre optique."
+---
+{%- assign m = site.data.mairie -%}
+{%- assign s = site.data.secheresse -%}
+<nav class="sommaire" aria-label="Sur cette page">
+  <ul>
+    <li><a href="#sante">Urgences et santé</a></li>
+    <li><a href="#eau">Eau potable</a></li>
+    {%- if s.actif %}
+    <li><a href="#secheresse">Sécheresse</a></li>
+    {%- endif %}
+    <li><a href="#dechets">Déchets</a></li>
+    <li><a href="#hiver">Routes en hiver</a></li>
+    <li><a href="#ecole">École et petite enfance</a></li>
+    <li><a href="#transport">Transport</a></li>
+    <li><a href="#fibre">Fibre optique</a></li>
+  </ul>
+</nav>
+
+<section class="bloc" id="sante" aria-labelledby="titre-sante">
+  <h2 id="titre-sante" class="titre-decore">Urgences et santé</h2>
+  <ul class="urgences" aria-label="Numéros d'urgence">
+    <li><a href="tel:112"><span class="urgence-numero">112</span><span>Appel d'urgence européen</span></a></li>
+    <li><a href="tel:15"><span class="urgence-numero">15</span><span>SAMU</span></a></li>
+    <li><a href="tel:18"><span class="urgence-numero">18</span><span>Pompiers</span></a></li>
+    <li><a href="tel:17"><span class="urgence-numero">17</span><span>Gendarmerie</span></a></li>
+  </ul>
+  <div class="grille-2">
+    <div class="panneau">
+      <h3>Pharmacie Santé et Montagnes, à Riom-ès-Montagnes</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>1 place du Monument, 15400 Riom-ès-Montagnes</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471780086">04 71 78 00 86</a></p>
+        <p>{% include icone.html nom="horloge" %}<span>Du lundi au samedi, <span class="sans-retour">9 h – 12 h</span> et <span class="sans-retour">14 h – 19 h</span></span></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>Gendarmerie de Riom-ès-Montagnes</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>2 rue Georges-Bataille, 15400 Riom-ès-Montagnes</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471780751">04 71 78 07 51</a></p>
+      </div>
+      <p class="note">En cas d'urgence, appelez le 17.</p>
+    </div>
+    <div class="panneau">
+      <h3>Médecins et professionnels de santé</h3>
+      <p>Pour trouver un médecin, un infirmier ou un autre professionnel de santé près de chez vous, consultez l'<a href="https://annuairesante.ameli.fr/" rel="noopener">annuaire santé de l'Assurance maladie</a>.</p>
+      <p>La nuit, le week-end et les jours fériés, appelez le 15.</p>
+    </div>
+    <div class="panneau">
+      <h3>Autres numéros utiles</h3>
+      <ul class="liste-simple">
+        <li><a href="tel:3237"><strong>3237</strong></a>&nbsp;: pharmacie de garde</li>
+        <li><a href="tel:114"><strong>114</strong></a>&nbsp;: urgence par SMS, pour les personnes sourdes ou malentendantes</li>
+        <li><a href="tel:+33472116911"><strong>04 72 11 69 11</strong></a>&nbsp;: centre antipoison de Lyon</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="eau" aria-labelledby="titre-eau">
+  <h2 id="titre-eau" class="titre-decore">Eau potable</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>La commune gère elle-même l'eau potable, avec cinq réseaux&nbsp;: Saint-Hippolyte, Béchadoire, La Bastide, Selins et Ribeyrolles.</p>
+      <p>L'Agence régionale de santé contrôle la qualité de l'eau, réseau par réseau. En 2026, les conclusions n'étaient pas les mêmes partout, et certaines signalaient une eau «&nbsp;de qualité sanitaire non satisfaisante&nbsp;»&nbsp;: <strong>consultez le dernier résultat de votre réseau</strong> et, en cas de doute, demandez à la mairie si une consigne est en cours.</p>
+      <p><a class="lien-fleche" href="https://orobnat.sante.gouv.fr/orobnat/afficherPage.do?methode=menu&amp;usd=AEP&amp;idRegion=84&amp;dpt=015" rel="noopener">{% include fleche.html texte="Les résultats officiels, sur le site du ministère de la Santé" icone="externe" %}</a></p>
+      <p>Une fuite sur le réseau, une coupure ou une eau trouble&nbsp;? Prévenez la mairie au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>.</p>
+      <p>Pour les assainissements individuels, comme les fosses septiques, le service public (SPANC) relève du Pays Gentiane, au <a href="tel:+33471782950">04 71 78 29 50</a>.</p>
+    </div>
+    <div class="panneau{% if s.actif %} panneau--alerte{% else %} panneau--info{% endif %}">
+      <h3>Sécheresse et usages de l'eau</h3>
+      {%- if s.actif %}
+      <p>Saint-Hippolyte est placée au <strong>{{ s.niveau_libelle }}</strong> sécheresse ({{ s.arrete }}).</p>
+      <p><a class="lien-fleche" href="#secheresse">{% include fleche.html texte="Les mesures en vigueur" %}</a></p>
+      {%- else %}
+      <p>Aucune restriction des usages de l'eau n'est en vigueur pour la commune. En période de sécheresse, le préfet peut limiter l'arrosage, le remplissage des piscines ou le lavage des véhicules&nbsp;: la mairie en informe les habitants.</p>
+      <p>Les mesures applicables à votre adresse&nbsp;: <a href="https://vigieau.gouv.fr/" rel="noopener"><strong>vigieau.gouv.fr</strong></a>, le site officiel de l'État.</p>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+
+{%- if s.actif %}
+<section class="bloc" id="secheresse" aria-labelledby="titre-secheresse">
+  <h2 id="titre-secheresse" class="titre-decore">Sécheresse&nbsp;: restrictions des usages de l'eau</h2>
+  <div class="panneau panneau--alerte">
+    <p class="mise-en-avant">Saint-Hippolyte est placée au {{ s.niveau_libelle }} sécheresse ({{ s.arrete }}).</p>
+    <p>Les restrictions peuvent évoluer. Toutes les mesures qui s'appliquent à votre adresse sont détaillées sur <a href="https://vigieau.gouv.fr/" rel="noopener">vigieau.gouv.fr</a>, le site officiel de l'État. Plus d'informations sur <a href="https://www.cantal.gouv.fr" rel="noopener">cantal.gouv.fr</a>.</p>
+  </div>
+</section>
+{%- endif %}
+
+<section class="bloc" id="dechets" aria-labelledby="titre-dechets">
+  <h2 id="titre-dechets" class="titre-decore">Déchets</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>La communauté de communes du Pays Gentiane est chargée de la collecte des déchets et des déchetteries.</p>
+      <h3>Dans le village</h3>
+      <ul>
+        <li><strong>Ordures ménagères</strong>&nbsp;: des conteneurs sont à disposition en plusieurs points de la commune.</li>
+        <li><strong>Tri</strong>&nbsp;: trois conteneurs se trouvent en contrebas de la mairie.</li>
+        <li><strong>Compost et déchets verts</strong>&nbsp;: un composteur partagé et une benne sont installés près du boulodrome, sous le parking de la mairie.</li>
+        <li><strong>Piles usagées</strong>&nbsp;: elles se déposent à la mairie.</li>
+      </ul>
+      <p>Encombrants, ferraille, appareils électriques, gravats, produits dangereux&nbsp;: direction la déchetterie.</p>
+      <p class="note">Ces points de collecte sont ceux qu'indique le site actuel de la commune. En cas de doute, renseignez-vous auprès de la mairie.</p>
+    </div>
+    <div class="panneau">
+      <h3>Déchetterie de <span class="sans-retour">Riom-ès-Montagnes</span></h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>Lieu-dit Roche Haute<br>15400 Riom-ès-Montagnes</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471783583">04 71 78 35 83</a></p>
+        <p>{% include icone.html nom="horloge" %}<span>Du lundi au vendredi, <span class="sans-retour">8 h 30 – 12 h</span> et <span class="sans-retour">14 h – 17 h 30</span>&nbsp;; le samedi, <span class="sans-retour">8 h 30 – 12 h</span></span></p>
+      </div>
+      <p class="note">Les horaires peuvent changer pendant l'été.</p>
+      <p><a class="lien-fleche" href="https://www.pays-gentiane.fr/agir-environnement.php" rel="noopener">{% include fleche.html texte="Les horaires sur pays-gentiane.fr" icone="externe" %}</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="hiver" aria-labelledby="titre-hiver">
+  <h2 id="titre-hiver" class="titre-decore">Routes en hiver</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Du <strong>1<sup>er</sup>&nbsp;novembre au 31&nbsp;mars</strong>, qu'il neige ou non, les véhicules doivent être équipés pour circuler sur toutes les routes du Cantal. Pour une voiture, un utilitaire ou un camping-car, il faut&nbsp;:</p>
+      <ul>
+        <li>soit quatre pneus hiver, ou quatre saisons, marqués du symbole «&nbsp;3PMSF&nbsp;» (une montagne et un flocon)&nbsp;;</li>
+        <li>soit des chaînes ou des chaussettes à neige dans le coffre, pour au moins deux roues motrices.</li>
+      </ul>
+      <p class="note">Arrêté préfectoral n°&nbsp;2021-1221, pris en application de la loi Montagne.</p>
+    </div>
+    <div class="panneau panneau--info">
+      <h3>Avant de prendre la route</h3>
+      <p>Le Conseil départemental publie l'état des routes du Cantal chaque matin d'hiver, sur Inforoute&nbsp;15.</p>
+      <p><a class="lien-fleche" href="https://www.inforoute15.fr/" rel="noopener">{% include fleche.html texte="L'état des routes, sur inforoute15.fr" icone="externe" %}</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="ecole" aria-labelledby="titre-ecole">
+  <h2 id="titre-ecole" class="titre-decore">École et petite enfance</h2>
+  <p class="bloc-intro">La commune n'a pas d'école. Les plus proches sont à Cheylade, la commune voisine, et à Riom-ès-Montagnes. Pour une inscription, renseignez-vous auprès de la mairie, qui vous indiquera l'école de rattachement de votre enfant.</p>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>École publique de Cheylade</h3>
+      <p>En regroupement avec celle du Claux, avec une cantine.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>2 rue de la Lettre<br>15400 Cheylade</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471400998">04 71 40 09 98</a></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>École publique <span class="sans-retour">Georges-Pompidou</span></h3>
+      <p>Maternelle et élémentaire, avec une cantine.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>Rue Marguerite-Meynial<br>15400 Riom-ès-Montagnes</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471781058">04 71 78 10 58</a></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>Collège <span class="sans-retour">Georges-Bataille</span></h3>
+      <p>Le collège public le plus proche.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>5 rue du 8-Mai-1945<br>15400 Riom-ès-Montagnes</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471780504">04 71 78 05 04</a></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>Relais petite enfance</h3>
+      <p>Pour les parents et les assistantes maternelles du Pays Gentiane.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33640410642">06 40 41 06 42</a></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>Transport scolaire</h3>
+      <p>Il dépend de la Région Auvergne-Rhône-Alpes. L'inscription se fait en ligne.</p>
+      <p><a class="lien-fleche" href="https://transportscolaire.auvergnerhonealpes.fr" rel="noopener">{% include fleche.html texte="S'inscrire en ligne" icone="externe" %}</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="transport" aria-labelledby="titre-transport">
+  <h2 id="titre-transport" class="titre-decore">Transport à la demande</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Pour faire ses courses, aller chez le médecin ou régler une démarche dans un bourg du territoire&nbsp;: la communauté de communes du Pays Gentiane propose un service de transport à la demande. Il s'adresse aux habitants qui ont des difficultés à se déplacer, en raison de leur âge, de leur santé ou de leur situation.</p>
+      <p>Le trajet se réserve par téléphone, <strong>au plus tard la veille avant 18&nbsp;h</strong>.</p>
+    </div>
+    <div class="panneau panneau--info">
+      <h3>Réserver un trajet</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<span><a href="tel:+33480007000">04 8000 7000</a>, puis choix n°&nbsp;1</span></p>
+      </div>
+      <p class="note">Renseignements&nbsp;: Pays Gentiane, <a href="tel:+33471782950">04 71 78 29 50</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="fibre" aria-labelledby="titre-fibre">
+  <h2 id="titre-fibre" class="titre-decore">Fibre optique</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Le réseau public de fibre optique d'Auvergne Très Haut Débit, porté par la Région Auvergne-Rhône-Alpes, dessert le Cantal. Pour savoir si votre logement peut être raccordé, consultez la carte de la fibre, puis contactez l'opérateur de votre choix&nbsp;: il s'occupe des démarches.</p>
+      <p><a class="lien-fleche" href="https://www.auvergne-numerique.fr/carte-fibre-v2/" rel="noopener">{% include fleche.html texte="La carte de la fibre d'Auvergne Numérique" icone="externe" %}</a></p>
+    </div>
+    <div class="panneau panneau--accent">
+      <h3>Adresse refusée par l'opérateur&nbsp;?</h3>
+      <p>Sur la carte de la fibre, repérez votre maison, cliquez sur son point, puis sur «&nbsp;+&nbsp;infos&nbsp;», et notez la référence qui commence par <strong>IMB/</strong>&nbsp;: donnez-la à l'opérateur, en précisant que l'adresse enregistrée est inexacte.</p>
+    </div>
+  </div>
+</section>

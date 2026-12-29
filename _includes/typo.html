@@ -1,0 +1,6 @@
+{%- comment -%}
+  Typographie française d'un texte court des fichiers _data (titre, résumé, rendez-vous) :
+  espaces insécables devant « : ; ? ! € », dans les guillemets et les heures, et « er » en exposant.
+  Paramètre : texte (obligatoire)
+{%- endcomment -%}
+{{- include.texte | replace: " :", "&nbsp;:" | replace: " ;", "&nbsp;;" | replace: " ?", "&nbsp;?" | replace: " !", "&nbsp;!" | replace: " €", "&nbsp;€" | replace: "« ", "«&nbsp;" | replace: " »", "&nbsp;»" | replace: " h ", "&nbsp;h&nbsp;" | replace: "1er ", "1<sup>er</sup> " -}}

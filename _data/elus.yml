@@ -1,0 +1,38 @@
+# Conseil municipal élu le 15 mars 2026 (sept conseillers, au premier tour).
+# Source : Répertoire national des élus (ministère de l'Intérieur), version du 20 novembre 2026.
+# Le répertoire donne les noms de famille en majuscules, sans accents : orthographe à confirmer
+# avec la mairie (par exemple « Vereme » ou « Vérème »).
+
+election: "15 mars 2026"
+
+maire:
+  nom: "Blandine Van-Dyk"
+  fonction: "Maire"
+
+adjoints:
+  - nom: "Eric Vereme"
+    fonction: "1er adjoint"
+  - nom: "Lydie Molinier"
+    fonction: "2e adjointe"
+
+# Ordre alphabétique
+conseillers:
+  - "Christiane Deflisque"
+  - "David Lemmet"
+  - "Claudine Liadouze"
+  - "Philippe Raymond"
+
+# Déléguée de la commune au conseil communautaire du Pays Gentiane
+# (Répertoire national des élus, conseillers communautaires)
+conseiller_communautaire: "Blandine Van-Dyk"
+
+# Les séances du conseil municipal (la plus récente en haut), à partir des avis de la mairie.
+# Aucune séance n'a encore été annoncée sur ce site : la liste est vide ([]).
+#
+# Modèle (remplacer la ligne [] par une ou plusieurs séances) :
+#   - date: "AAAA-MM-JJ"
+#     quand: "Vendredi 15 janvier 2027 à 18 h"
+#     ordre_du_jour:
+#       - "Premier point"
+#       - "Deuxième point"
+seances: []

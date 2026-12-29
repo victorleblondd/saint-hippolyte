@@ -1,0 +1,86 @@
+---
+title: "Le conseil municipal"
+permalink: /conseil-municipal/
+chapo: "Sept élus au service de la commune, élus le 15 mars 2026 pour six ans&nbsp;: la maire, ses deux adjoints et quatre conseillers municipaux."
+description: "Le conseil municipal de Saint-Hippolyte (Cantal) : la maire Blandine Van-Dyk, les deux adjoints et les quatre conseillers élus en mars 2026, les séances du conseil et les groupements dont la commune est membre."
+---
+{%- assign e = site.data.elus -%}
+{%- assign m = site.data.mairie -%}
+<section class="bloc" aria-labelledby="titre-maire">
+  <h2 id="titre-maire" class="titre-decore">La maire et les adjoints</h2>
+  <p class="bloc-intro">Pour toute question, contactez une élue ou un élu par l'intermédiaire de la mairie, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>.</p>
+  <div class="grille-3 grille-elus">
+    <div class="panneau carte-elu">
+      <p class="fonction">{{ e.maire.fonction }}</p>
+      <h3 class="nom">{{ e.maire.nom }}</h3>
+    </div>
+    {%- for a in e.adjoints %}
+    <div class="panneau carte-elu">
+      <p class="fonction">{{ a.fonction | replace: "1er", "1<sup>er</sup>" | replace: "1re", "1<sup>re</sup>" | replace: "2e", "2<sup>e</sup>" | replace: "3e", "3<sup>e</sup>" }}</p>
+      <h3 class="nom">{{ a.nom }}</h3>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<div class="grille-3 bloc">
+  <section class="panneau" aria-labelledby="titre-conseillers">
+    <h2 id="titre-conseillers" class="h3-like">Les conseillers municipaux</h2>
+    <ul class="liste-noms liste-noms--simple">
+      {%- for c in e.conseillers %}
+      <li>{{ c }}</li>
+      {%- endfor %}
+    </ul>
+    <p class="note">Élus le {{ e.election }}, dès le premier tour. La maire et les adjoints ont ensuite été élus par le conseil municipal.</p>
+  </section>
+  <section class="panneau panneau--info" aria-labelledby="titre-publiques">
+    <h2 id="titre-publiques" class="h3-like">Des séances publiques</h2>
+    <p>Les séances du conseil municipal sont publiques. Leur date et leur ordre du jour sont affichés à la mairie.</p>
+    <p><a class="lien-fleche" href="{{ '/affichage-legal/' | relative_url }}">{% include fleche.html texte="Affichage légal" %}</a></p>
+  </section>
+  <section class="panneau" aria-labelledby="titre-intercommunalite">
+    <h2 id="titre-intercommunalite" class="h3-like">Le Pays Gentiane</h2>
+    <p>Saint-Hippolyte fait partie de cette communauté de communes, qui en réunit dix-sept autour de Riom-ès-Montagnes, son siège. <span class="sans-retour">{{ e.conseiller_communautaire }}</span> y représente la commune au conseil communautaire.</p>
+    <p><a class="lien-fleche" href="https://www.pays-gentiane.fr/" rel="noopener">{% include fleche.html texte="Le site du Pays Gentiane" icone="externe" %}</a></p>
+  </section>
+</div>
+
+<section class="bloc" id="seances" aria-labelledby="titre-seances">
+  <h2 id="titre-seances" class="titre-decore">Les séances du conseil</h2>
+  {%- if e.seances.size > 0 %}
+  <p class="bloc-intro">Les ordres du jour publiés par la mairie, de la plus récente à la plus ancienne séance.</p>
+  <div class="grille-2 liste-seances">
+    {%- for s in e.seances %}
+    <article class="panneau seance" id="seance-{{ s.date }}">
+      <p class="surtitre">Séance du conseil municipal</p>
+      <h3><time datetime="{{ s.date }}">{{ s.quand }}</time></h3>
+      <ul>
+        {%- for point in s.ordre_du_jour %}
+        <li>{{ point }}</li>
+        {%- endfor %}
+      </ul>
+    </article>
+    {%- endfor %}
+  </div>
+  {%- else %}
+  <div class="panneau">
+    <p>La date et l'ordre du jour des prochaines séances du conseil municipal seront publiés ici, dès leur annonce par la mairie.</p>
+    <p class="note">Toute personne peut demander communication des procès-verbaux du conseil municipal, des budgets et des comptes de la commune et des arrêtés municipaux (article L.&nbsp;2121-26 du code général des collectivités territoriales).</p>
+  </div>
+  {%- endif %}
+</section>
+
+<section class="bloc" id="groupements" aria-labelledby="titre-groupements">
+  <h2 id="titre-groupements" class="titre-decore">La commune et ses groupements</h2>
+  <p class="bloc-intro">Pour certains services, Saint-Hippolyte s'associe à d'autres communes au sein de groupements.</p>
+  <div class="panneau">
+    <ul class="liste-noms">
+      <li>Communauté de communes du Pays Gentiane</li>
+      <li>Syndicat intercommunal de cylindrage de la région de Riom-ès-Montagnes</li>
+      <li>Syndicat départemental d'énergies du Cantal</li>
+      <li>Syndicat mixte du parc naturel régional des Volcans d'Auvergne</li>
+      <li>Syndicat mixte AGEDI</li>
+    </ul>
+    <p class="note">D'après la base nationale des intercommunalités (Banatic).</p>
+  </div>
+</section>

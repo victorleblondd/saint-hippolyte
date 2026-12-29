@@ -1,0 +1,116 @@
+---
+title: "La mairie"
+permalink: /mairie/
+chapo: "Horaires et coordonnées de la mairie, démarches administratives, travaux et services de proximité à Riom-ès-Montagnes."
+description: "Mairie de Saint-Hippolyte (Cantal) : adresse, téléphone, courriel, horaires d'ouverture du secrétariat, démarches administratives, règles d'urbanisme, France Services et CLIC du Haut-Cantal à Riom-ès-Montagnes."
+---
+{%- assign m = site.data.mairie -%}
+<nav class="sommaire" aria-label="Sur cette page">
+  <ul>
+    <li><a href="#contact">Contact et horaires</a></li>
+    <li><a href="#demarches">Vos démarches</a></li>
+    <li><a href="#riom">France Services et CLIC</a></li>
+    <li><a href="#informations">Rester informé</a></li>
+  </ul>
+</nav>
+
+<section class="bloc" id="contact" aria-labelledby="titre-contact">
+  <h2 id="titre-contact" class="titre-decore">Nous contacter</h2>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>Coordonnées</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>{{ m.nom }}<br>{{ m.adresse_ligne1 }}<br>{{ m.adresse_ligne2 }}</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a></p>
+        <p>{% include icone.html nom="email" %}<a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>Horaires d'ouverture</h3>
+      {% include horaires.html semaine_complete=true %}
+      <p class="note">Horaires du secrétariat de mairie, ouvert au public. En cas de doute, appelez avant de vous déplacer.</p>
+    </div>
+    <div class="panneau panneau--info">
+      <h3>Rencontrer vos élus</h3>
+      <p>Pour rencontrer la maire ou l'un de ses deux adjoints, adressez-vous au secrétariat de mairie, aux heures d'ouverture, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>, ou écrivez à la mairie.</p>
+      <p><a class="lien-fleche" href="{{ '/conseil-municipal/' | relative_url }}">{% include fleche.html texte="Le conseil municipal" %}</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="demarches" aria-labelledby="titre-demarches">
+  <h2 id="titre-demarches" class="titre-decore">Vos démarches</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Le secrétariat de mairie vous renseigne sur vos démarches&nbsp;: état civil, inscription sur les listes électorales, recensement citoyen, urbanisme, cimetière… Il est ouvert au public le mardi matin et le jeudi.</p>
+      <p>Toutes les démarches administratives, et la plupart des formulaires, sont en ligne sur <a href="https://www.service-public.gouv.fr/" rel="noopener">service-public.gouv.fr</a>, le site officiel de l'administration française. Les demandes de carte d'identité, de passeport, de permis de conduire et de carte grise se font sur le site de l'<a href="https://ants.gouv.fr/" rel="noopener">Agence nationale des titres sécurisés</a>.</p>
+      <p>La salle de la mairie se loue pour une réunion ou une fête de famille.</p>
+      <p><a class="lien-fleche" href="{{ '/vie-locale/' | relative_url }}#salle">{% include fleche.html texte="La salle de la mairie" %}</a></p>
+    </div>
+    <div class="panneau" id="urbanisme">
+      <h3>Avant vos travaux</h3>
+      <p>La commune n'a pas de plan local d'urbanisme&nbsp;: le règlement national d'urbanisme s'applique. Avant de construire, d'agrandir ou de modifier une façade ou un toit, renseignez-vous à la mairie.</p>
+      <p>L'église et le sanctuaire de la Font-Sainte sont inscrits aux monuments historiques. Autour d'eux, l'avis de l'architecte des Bâtiments de France peut être nécessaire.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="riom" aria-labelledby="titre-riom">
+  <h2 id="titre-riom" class="titre-decore">Des services à Riom-ès-Montagnes</h2>
+  <p class="bloc-intro">La communauté de communes du Pays Gentiane a installé ces services à la même adresse, au 3&nbsp;place Charles-de-Gaulle. L'ouverture était annoncée pour le 17&nbsp;décembre&nbsp;2026.</p>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>France Services</h3>
+      <p>Impôts, santé, retraite, famille, emploi, titres d'identité, démarches en ligne&nbsp;: des agents vous accompagnent gratuitement.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471782950">04 71 78 29 50</a></p>
+        <p>{% include icone.html nom="email" %}<a href="mailto:efs@pays-gentiane.com">efs@<wbr>pays-gentiane.com</a></p>
+        <p>{% include icone.html nom="horloge" %}<span>Du lundi au jeudi, <span class="sans-retour">9 h – 12 h</span> et <span class="sans-retour">14 h – 17 h</span>&nbsp;; le vendredi, <span class="sans-retour">9 h – 12 h</span></span></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>La conseillère numérique</h3>
+      <p>Une aide pour utiliser un ordinateur, une tablette ou un téléphone, et pour vos démarches en ligne. Permanence sans rendez-vous le mercredi après-midi.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471782950">04 71 78 29 50</a></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>Le CLIC du Haut-Cantal</h3>
+      <p>Ce centre d'information et de coordination renseigne et oriente les personnes âgées et leurs proches.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471782510">04 71 78 25 10</a></p>
+        <p>{% include icone.html nom="email" %}<a href="mailto:clic@pays-gentiane.com">clic@<wbr>pays-gentiane.com</a></p>
+      </div>
+    </div>
+  </div>
+  <p class="note bloc-suite">Ces horaires datent d'avant le déménagement&nbsp;: appelez avant de vous déplacer.</p>
+</section>
+
+<section class="bloc" id="informations" aria-labelledby="titre-informations">
+  <h2 id="titre-informations" class="titre-decore">Rester informé</h2>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>Infos &amp; Alertes</h3>
+      <p>Les informations utiles à la vie de la commune, de la plus récente à la plus ancienne.</p>
+      <p><a class="lien-fleche" href="{{ '/infos-alertes/' | relative_url }}">{% include fleche.html texte="Les dernières infos" %}</a></p>
+    </div>
+    <div class="panneau">
+      <h3>L'affichage légal</h3>
+      <p>Les arrêtés et les autres documents officiels, aussi affichés à la mairie.</p>
+      <p><a class="lien-fleche" href="{{ '/affichage-legal/' | relative_url }}">{% include fleche.html texte="Affichage légal" %}</a></p>
+    </div>
+    {%- if site.proposition %}
+    <div class="panneau">
+      <h3>Le site officiel actuel</h3>
+      <p>Ce site est une proposition. Le site officiel de la commune reste sainthippolyte15.fr.</p>
+      <p><a class="lien-fleche" href="{{ site.site_officiel_actuel }}" rel="noopener">{% include fleche.html texte="sainthippolyte15.fr" icone="externe" %}</a></p>
+    </div>
+    {%- else %}
+    <div class="panneau">
+      <h3>À la mairie</h3>
+      <p>Les panneaux d'affichage de la commune et le secrétariat de mairie, aux heures d'ouverture.</p>
+    </div>
+    {%- endif %}
+  </div>
+</section>

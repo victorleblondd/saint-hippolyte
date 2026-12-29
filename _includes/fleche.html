@@ -1,0 +1,9 @@
+{%- comment -%}
+  Texte d'un lien suivi d'une flèche : la flèche reste collée au dernier mot (jamais seule à la ligne).
+  Paramètres : texte (obligatoire), icone="externe" (facultatif ; "fleche" par défaut)
+{%- endcomment -%}
+{%- assign _mots = include.texte | split: " " -%}
+{%- assign _dernier = _mots | last -%}
+{%- assign _n = _mots | size | minus: 1 -%}
+{%- for _mot in _mots limit: _n -%}{{ _mot }} {% endfor -%}
+<span class="sans-retour">{{ _dernier }}{% assign _icone = include.icone | default: "fleche" %}{% include icone.html nom=_icone %}</span>

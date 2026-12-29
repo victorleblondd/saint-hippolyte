@@ -1,0 +1,87 @@
+# =====================================================================
+#  AFFICHAGE LÉGAL
+#  Le document le plus récent se place TOUT EN HAUT de la liste « documents ».
+#
+#  Ajouter un document :
+#    1. Déposer le fichier PDF dans le dossier  documents/affichage-legal/
+#       Nom conseillé : AAAA-MM-JJ-sujet-court.pdf  (sans accents ni espaces)
+#       (ou ajouter son adresse dans outils/fichiers-a-recuperer.txt : voir README.md)
+#    2. Copier le modèle ci-dessous en tête de la liste « documents », puis le remplir.
+#
+#  - date: "AAAA-MM-JJ"                date de publication (affichage)
+#    type: compte-rendu                compte-rendu, deliberation, proces-verbal,
+#                                      convocation, arrete-municipal,
+#                                      arrete-prefectoral ou divers
+#    numero: "AR_010_2026"             facultatif
+#    titre: "Objet du document"
+#    pdf: "AAAA-MM-JJ-sujet-court.pdf"  nom exact du fichier déposé
+#    resume: "Une phrase."             facultatif
+#    texte: |                          le texte du document, en HTML simple : à remplir
+#      <p>…</p>                        quand le PDF est un scan (image sans texte lisible)
+# =====================================================================
+
+# Types de documents proposés dans le filtre (seuls les types présents s'affichent)
+types:
+  - code: compte-rendu
+    nom: "Compte rendu de séance"
+    pluriel: "Comptes rendus"
+  - code: deliberation
+    nom: "Délibérations"
+    pluriel: "Délibérations"
+  - code: proces-verbal
+    nom: "Procès-verbal"
+    pluriel: "Procès-verbaux"
+  - code: convocation
+    nom: "Convocation"
+    pluriel: "Convocations"
+  - code: arrete-municipal
+    nom: "Arrêté municipal"
+    pluriel: "Arrêtés municipaux"
+  - code: arrete-prefectoral
+    nom: "Arrêté préfectoral"
+    pluriel: "Arrêtés préfectoraux"
+  - code: divers
+    nom: "Divers"
+    pluriel: "Divers"
+
+# Années proposées dans le filtre
+annees: [2026]
+
+# Documents publiés
+documents:
+  - date: "2026-10-20"
+    type: arrete-prefectoral
+    numero: "DREAL-AURA-EHN-2026-69"
+    titre: "Autorisation de pénétrer sur les propriétés privées non closes pour réaliser des prospections botaniques"
+    resume: "Arrêté du préfet du Cantal du 20 octobre 2026, dans le cadre des missions d'intérêt général du Conservatoire botanique national du Massif central. Saint-Hippolyte fait partie des communes concernées."
+    pdf: "2026-10-20-arrete-prospections-botaniques.pdf"
+    texte: |
+      <p>Préfet du Cantal – Direction régionale de l'environnement, de l'aménagement et du logement Auvergne-Rhône-Alpes.</p>
+      <p><strong>Arrêté n°&nbsp;DREAL-AURA-EHN-2026-69 du 20/10/2026</strong> (n°&nbsp;RAA 15-2026-10-20-00006)</p>
+      <p><strong>Objet&nbsp;:</strong> arrêté préfectoral portant autorisation de pénétrer sur les propriétés privées non closes pour réaliser des prospections botaniques dans le cadre des missions d'intérêt général du Conservatoire botanique national du Massif central.</p>
+      <p>Le préfet du département du Cantal,</p>
+      <p>Vu le Code de l'environnement, notamment les articles L.&nbsp;411-1.A et L.&nbsp;414-10 relatifs à l'inventaire national du patrimoine naturel&nbsp;;</p>
+      <p>Vu la loi du 29&nbsp;décembre 1892 modifiée, relative aux dommages causés à la propriété privée par l'exécution des travaux publics&nbsp;;</p>
+      <p>Vu l'arrêté ministériel du 18&nbsp;février 2022 relatif à la procédure d'agrément en qualité de Conservatoire botanique national&nbsp;;</p>
+      <p>Vu l'arrêté ministériel du 18&nbsp;décembre 2025 relatif à l'agrément du Conservatoire botanique du Massif central en tant que Conservatoire botanique national, pour une période de 10&nbsp;ans&nbsp;;</p>
+      <p>Vu la circulaire ministérielle du 2&nbsp;octobre 2007 relative à l'accès à la propriété privée dans le cadre des inventaires du patrimoine naturel prévus à l'article L.&nbsp;411-1.A du Code de l'environnement&nbsp;;</p>
+      <p>Considérant la demande en date du 14&nbsp;février 2026 présentée par le Conservatoire botanique national du Massif central en vue d'obtenir l'autorisation pour son personnel de pouvoir accéder aux propriétés privées non closes dans le but de réaliser des prospections botaniques dans le cadre de ses missions de connaissance de la flore sauvage et des habitats naturels et semi-naturels&nbsp;;</p>
+      <p>Considérant que le Conservatoire botanique national du Massif central est un établissement public agréé par le ministère de la Transition écologique, de la Biodiversité et des Négociations internationales sur le climat et la nature, qu'au titre de l'article R.&nbsp;416-1 du Code de l'environnement, il participe à l'élaboration et à la mise en œuvre de l'inventaire du patrimoine naturel (art.&nbsp;L.&nbsp;411-1-A) en ce qui concerne les éléments de la flore, de la fonge, des végétations et des habitats naturels et semi-naturels, qu'il est financé par l'État et assure une mission d'intérêt général en réalisant des relevés de végétations sur le terrain, puis en les analysant au travers d'expertises et programmes de connaissance, qu'il contribue notamment au programme CARHAB visant à établir une cartographie nationale des habitats naturels et semi-naturels, ainsi qu'à l'observatoire des prairies à flore diversifiée du Massif central&nbsp;;</p>
+      <p>Considérant que ces inventaires et suivis naturalistes sont effectués pour et sous la responsabilité de la direction régionale de l'environnement, de l'aménagement et du logement&nbsp;;</p>
+      <p>Considérant l'absence de dépossession des propriétaires&nbsp;;</p>
+      <p>Sur proposition du directeur régional de l'environnement, de l'aménagement et du logement Auvergne-Rhône-Alpes&nbsp;;</p>
+      <p><strong>Arrête</strong></p>
+      <p><strong>Article 1.</strong> En vue d'exécuter les opérations nécessaires à la réalisation d'inventaires naturalistes sur les habitats naturels et semi-naturels, le personnel du Conservatoire botanique national du Massif central (CBNMC), dont le siège est situé 3&nbsp;rue Adrienne-de-Noailles à 43230 Chavaniac-Lafayette, est autorisé à procéder à toutes les opérations qu'exigent leurs travaux, dont les visites de terrains, les photographies et autres supports d'inventaires, ou toute autre opération que l'étude rend indispensable, et à cet effet, à pénétrer dans les propriétés privées non closes (excluant les terrains physiquement clos, les bâtiments et leurs abords privatifs), situées sur le territoire des communes du département du Cantal dont la liste figure en annexe du présent arrêté.</p>
+      <p><strong>Article 2.</strong> La présente autorisation est accordée à partir de la date de notification du présent arrêté et jusqu'au 18&nbsp;décembre 2035, date d'échéance de l'agrément du Conservatoire botanique alpin du Massif central.</p>
+      <p><strong>Article 3.</strong> Chacun des agents autorisés à agir en vertu de l'article 1 sera en possession d'une copie du présent arrêté ainsi que d'un ordre de mission nominatif établi par le CBNMC. Ils devront être présentés à toute réquisition.</p>
+      <p><strong>Article 4.</strong> Les personnes bénéficiaires de la présente autorisation ne pourront pénétrer dans les propriétés privées non closes qu'après un délai d'affichage de dix jours dans chaque mairie concernée, conformément aux formalités prescrites par l'article 1 de la loi du 29&nbsp;décembre 1892 modifiée. Les personnes bénéficiaires prennent toutes les dispositions pour informer les propriétaires ou exploitants concernés en amont de la prospection et s'appuient pour cela sur des relais d'information notamment auprès des exploitants agricoles ou propriétaires forestiers.</p>
+      <p><strong>Article 5.</strong> Défense est faite aux propriétaires d'opposer aux personnes bénéficiaires de la présente autorisation toute forme de trouble, entrave ou empêchement.</p>
+      <p><strong>Article 6.</strong> Les maires des communes concernées sont invités à prêter leur concours et, au besoin, l'appui de leur autorité pour écarter les difficultés auxquelles pourrait donner lieu l'exécution des opérations envisagées.</p>
+      <p><strong>Article 7.</strong> Les agents missionnés pour réaliser les inventaires doivent respecter l'intégrité des biens et propriétés traversés. Les indemnités qui pourraient être dues pour dommages causés aux propriétaires seront à la charge de l'administration. À défaut d'entente amiable, le dommage sera évalué par le tribunal administratif de Lyon.</p>
+      <p><strong>Article 8.</strong> Le présent arrêté sera publié et affiché durant au moins 3&nbsp;mois dans les communes listées ci-après en annexe, à la diligence des maires au moins dix jours avant le début des opérations d'inventaire. Un certificat constatant l'accomplissement de cette formalité sera adressé par chaque maire par format électronique à la direction régionale de l'environnement, de l'aménagement et du logement Auvergne-Rhône-Alpes.</p>
+      <p><strong>Article 9.</strong> Le Conservatoire botanique met à disposition sur un site internet une cartographie des communes ou mailles prospectées chaque année. Lien&nbsp;: <a href="https://www.cbnmc.fr/5-presentation/6-missions/15-connaissance/17-inventaire-cartographie" rel="noopener">inventaire et cartographie, sur cbnmc.fr</a>.</p>
+      <p><strong>Article 10.</strong> Le présent arrêté peut faire l'objet d'un recours dans les deux mois qui suivent sa notification ou sa publication&nbsp;: soit, directement, d'un recours contentieux auprès du tribunal administratif de Clermont-Ferrand, par courrier ou via l'application Télérecours (www.telerecours.fr)&nbsp;; soit, préalablement, d'un recours administratif gracieux auprès du directeur régional de l'environnement, de l'aménagement et du logement ou hiérarchique auprès du préfet de département. Dans ce cas, la décision de rejet du recours préalable expresse, ou la décision tacite née du silence de l'administration à l'issue du délai de deux mois à compter de la réception du recours administratif préalable, peut faire l'objet, avec la décision contestée, d'un recours contentieux dans les conditions indiquées à l'alinéa précédent.</p>
+      <p><strong>Article 11.</strong> Le secrétaire général de la préfecture du Cantal, le directeur régional de l'environnement, de l'aménagement et du logement Auvergne-Rhône-Alpes, le directeur départemental des territoires du Cantal, et les maires des communes concernées, sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté. Cet arrêté sera publié au recueil des actes administratifs de la préfecture du Cantal, affiché dans chaque mairie concernée au moins dix jours avant le début des opérations de terrain et une copie sera notifiée par la DREAL au Conservatoire botanique national du Massif central.</p>
+      <p>Le préfet, <em>signé</em>.</p>
+      <p><strong>Annexe 1.</strong> Liste des communes concernées dans le département du Cantal&nbsp;: elle comprend Saint-Hippolyte (15190). La liste complète est dans le PDF, pages 4 et 5.</p>
+      <p><strong>Annexe 2.</strong> Modèle de l'ordre de mission nominatif remis aux agents du Conservatoire botanique, dans le PDF, page 6.</p>

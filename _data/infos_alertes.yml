@@ -1,0 +1,93 @@
+# =====================================================================
+#  INFOS & ALERTES
+#  La publication la plus récente se place TOUT EN HAUT de la liste.
+#
+#  Ajouter un avis en PDF :
+#    1. Déposer le fichier PDF dans le dossier  documents/infos-alertes/
+#       Nom conseillé : AAAA-MM-JJ-sujet-court.pdf  (sans accents ni espaces)
+#       (ou ajouter son adresse dans outils/fichiers-a-recuperer.txt : voir README.md)
+#    2. Copier le modèle ci-dessous tout en haut de la liste, puis le remplir.
+#
+#  - date: "AAAA-MM-JJ"               date de l'avis
+#    heure: "HH:MM"                   facultatif
+#    type: alerte                     alerte (rouge) ou info
+#    theme: eau                       eau, travaux (travaux et circulation), vie (services et vie locale)
+#    titre: "Titre de l'avis"
+#    resume: "Une ou deux phrases qui disent l'essentiel."
+#    pdf: "AAAA-MM-JJ-sujet-court.pdf"    facultatif : nom exact du fichier déposé
+#    bandeau_jusquau: "AAAA-MM-JJ"    facultatif : bandeau rouge sur l'accueil
+#                                     jusqu'à cette date incluse (alertes)
+#    source: "nom de l'organisme"     facultatif : quand l'information ne vient pas de la mairie
+#    source_lien: "https://…"         facultatif : la page d'origine (avec « source »)
+#    lien: "/conseil-municipal/"      facultatif : page du site à ouvrir
+#    lien_texte: "Texte du lien"      (avec « lien »)
+#    texte: |                         le texte complet de l'avis, en HTML simple
+#      <p>…</p>
+#    photos:                          facultatif : photos sous le texte de l'avis
+#      - fichier: "nom.jpg"           déposé dans assets/images/avis/
+#        alt: "Ce que montre la photo."
+#        largeur: 1000                dimensions du fichier, en pixels
+#        hauteur: 750
+#
+#  Le champ « texte » est indispensable quand l'avis est une affiche (image ou PDF scanné) :
+#  il reprend toutes ses informations, pour les personnes qui ne peuvent pas lire l'image.
+#
+#  Au 30 décembre 2026, la mairie n'a pas publié d'avis repris ici : les trois premières informations
+#  viennent de l'Insee, de la communauté de communes et de la préfecture, avec leur source.
+# =====================================================================
+
+- date: "2026-12-17"
+  type: info
+  theme: vie
+  titre: "96 habitants : la nouvelle population officielle de la commune"
+  resume: "L'Insee a publié les populations officielles qui s'appliquent à partir du 1er janvier 2027. Saint-Hippolyte compte 96 habitants."
+  source: "Insee, population de référence 2025"
+  source_lien: "https://www.insee.fr/fr/statistiques/9167359?geo=COM-15190"
+  texte: |
+    <p>L'Insee établit chaque année la population officielle de toutes les communes, à partir des enquêtes de recensement. Les chiffres publiés le 17&nbsp;décembre&nbsp;2026 décrivent la situation au 1<sup>er</sup>&nbsp;janvier&nbsp;2025 et s'appliquent à partir du 1<sup>er</sup>&nbsp;janvier&nbsp;2027.</p>
+    <ul>
+      <li><strong>Population municipale&nbsp;: 96&nbsp;habitants.</strong> Ce sont les personnes qui vivent habituellement dans la commune. Elles étaient 104 en 2019 et 122 en 1999.</li>
+      <li><strong>Population totale&nbsp;: 103&nbsp;habitants.</strong> Elle ajoute les personnes qui vivent habituellement ailleurs mais ont gardé une résidence dans la commune, comme des élèves ou des étudiants logés près de leur établissement.</li>
+    </ul>
+    <p>Dans les petites communes, tous les habitants sont recensés une fois tous les cinq ans. D'après le calendrier de l'Insee, la prochaine enquête à Saint-Hippolyte aura lieu en 2031.</p>
+
+- date: "2026-12-02"
+  type: info
+  theme: vie
+  titre: "France Services et le Pays Gentiane changent d'adresse à Riom-ès-Montagnes"
+  resume: "Les services sont désormais au 3 place Charles-de-Gaulle, avec une ouverture annoncée pour le 17 décembre : France Services, le CLIC du Haut-Cantal, le Relais petite enfance et l'accueil de loisirs."
+  source: "communauté de communes du Pays Gentiane"
+  source_lien: "https://www.pays-gentiane.fr/news/perturbation-des-services-demenagement.php"
+  lien: "/mairie/#riom"
+  lien_texte: "Coordonnées et horaires"
+  texte: |
+    <p>La communauté de communes a fermé son accueil du 10 au 16&nbsp;décembre&nbsp;2026, le temps de déménager. Elle annonçait l'ouverture de ses nouveaux locaux pour le <strong>17&nbsp;décembre</strong>, au <strong>3&nbsp;place Charles-de-Gaulle, à Riom-ès-Montagnes</strong>.</p>
+    <p>Vous y trouverez&nbsp;:</p>
+    <ul>
+      <li>France Services et la conseillère numérique&nbsp;;</li>
+      <li>le CLIC du Haut-Cantal, pour les aînés et leurs proches&nbsp;;</li>
+      <li>le Relais petite enfance&nbsp;;</li>
+      <li>l'accueil de loisirs&nbsp;;</li>
+      <li>le lieu d'accueil enfants-parents&nbsp;;</li>
+      <li>les services administratifs de la communauté de communes.</li>
+    </ul>
+    <p>Avant un déplacement, vous pouvez vous renseigner au <a href="tel:+33471782950">04 71 78 29 50</a>.</p>
+
+- date: "2026-10-20"
+  type: info
+  theme: vie
+  titre: "Des botanistes peuvent étudier la flore sur les terrains non clos"
+  resume: "Un arrêté du préfet autorise les agents du Conservatoire botanique national du Massif central à entrer dans les propriétés privées non closes. Saint-Hippolyte fait partie des communes concernées."
+  source: "préfecture du Cantal, arrêté du 20 octobre 2026"
+  lien: "/affichage-legal/#dreal-aura-ehn-2026-69"
+  lien_texte: "L'arrêté complet, dans l'affichage légal"
+  texte: |
+    <p>Ces agents recensent les plantes et les milieux naturels, dans le cadre d'une mission d'intérêt général. Ce que prévoit l'arrêté&nbsp;:</p>
+    <ul>
+      <li>les terrains clos, les bâtiments et leurs abords privatifs ne sont pas concernés&nbsp;;</li>
+      <li>chaque agent porte sur lui une copie de l'arrêté et un ordre de mission à son nom, qu'il présente à la demande&nbsp;;</li>
+      <li>les agents respectent les biens et les propriétés qu'ils traversent&nbsp;;</li>
+      <li>les propriétaires ne peuvent pas s'opposer à leur passage&nbsp;;</li>
+      <li>l'arrêté est affiché en mairie au moins dix jours avant le début des visites.</li>
+    </ul>
+    <p>L'autorisation est valable jusqu'au 18&nbsp;décembre&nbsp;2035.</p>

@@ -1,0 +1,28 @@
+{%- comment -%}
+  « L'année de la Vierge » : l'altitude de la statue de Notre-Dame de la Font-Sainte au fil des mois.
+  Le texte voisin donne les mêmes informations : le dessin est masqué aux lecteurs d'écran.
+  Positions (jour de l'année / 365) : Montade mi-mai = 37,5 % ; fête des bergers mi-août = 63,3 % ;
+  Dévalade fin septembre = 74,8 %.
+{%- endcomment -%}
+{%- assign _mois_courts = "janv.,févr.,mars,avr.,mai,juin,juil.,août,sept.,oct.,nov.,déc." | split: "," -%}
+<div class="saisons" aria-hidden="true">
+  <div class="saisons-trace">
+    <svg viewBox="0 0 365 100" preserveAspectRatio="none" focusable="false">
+      <path class="saisons-aire" d="M0 74H134.5L139.5 22H270.5L275.5 74H365V100H0z"/>
+      <path class="saisons-ligne" d="M0 74H134.5L139.5 22H270.5L275.5 74H365"/>
+    </svg>
+    <span class="saisons-point" style="left: 37.5%; top: 48%"></span>
+    <span class="saisons-point" style="left: 63.3%; top: 22%"></span>
+    <span class="saisons-point" style="left: 74.8%; top: 48%"></span>
+    <span class="saisons-etape saisons-etape--montade">La Montade</span>
+    <span class="saisons-etape saisons-etape--fete">Fête des bergers</span>
+    <span class="saisons-etape saisons-etape--devalade">La Dévalade</span>
+    <span class="saisons-lieu saisons-lieu--haut"><strong>1&nbsp;230&nbsp;m</strong> La Font-Sainte</span>
+    <span class="saisons-lieu saisons-lieu--bas"><strong>1&nbsp;010&nbsp;m</strong> L'église du village</span>
+  </div>
+  <div class="saisons-mois">
+    {%- for mois in _mois_courts %}
+    <span><span class="saisons-mois-long">{{ mois }}</span><span class="saisons-mois-court">{{ mois | slice: 0 | upcase }}</span></span>
+    {%- endfor %}
+  </div>
+</div>
