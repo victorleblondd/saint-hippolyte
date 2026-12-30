@@ -20,14 +20,14 @@ Informations relevées les 29 et 30 décembre 2026.
 - Le site actuel de la commune, sans reprise de ses textes ni de ses photos : salle de la mairie, points de collecte des déchets, associations, fermes, four de Rastoul.
 - Le Répertoire national des élus (version du 20 novembre 2026) : le conseil municipal élu le 15 mars 2026 et la déléguée au conseil communautaire ; Banatic : les groupements ; le Géoportail de l'urbanisme : la commune est au règlement national d'urbanisme.
 - L'Insee : population municipale 2025 (96 habitants) et calendrier du recensement (prochaine enquête en 2031) ; le Journal officiel : les associations.
-- L'API Découpage administratif : superficie ; l'IGN : altitude du bourg et profil de la randonnée ; Wikipédia : altitudes extrêmes, hameaux, nom occitan.
+- L'API Découpage administratif : superficie ; la Base adresse nationale : hameaux ; l'IGN : altitude du bourg et profil de la randonnée ; Wikipédia : altitudes extrêmes et nom occitan.
 - La préfecture du Cantal : arrêté n° DREAL-AURA-EHN-2026-69 du 20 octobre 2026 (prospections botaniques) et équipements d'hiver (arrêté n° 2021-1221) ; Inforoute 15, du Conseil départemental : état des routes.
 - Le contrôle sanitaire de l'eau (ministère de la Santé, base Hub'Eau : prélèvements du 27 mai 2026) et VigiEau (sécheresse, consulté le 29 décembre 2026).
 - Le ministère de la Culture : église (Mérimée PA00093641), garde-corps de tribune et cloches (Palissy PM15000432 et PM15000433), sanctuaire de la Font-Sainte (Mérimée PA15000061).
 - Déribier du Châtelet, *Dictionnaire statistique, ou Histoire, description et statistique du département du Cantal*, 1855, p. 188 (légende des pois) et p. 466-468 (la commune), relu sur les pages numérisées ; Émile Amé, *Dictionnaire topographique du département du Cantal*, 1897.
 - L'agenda 2026-2027 du diocèse de Saint-Flour : dates de la Montade et de la fête des bergers.
 - Cantal Destination et l'office de tourisme Destination Haut Cantal : Font-Sainte, randonnées, croix de Ribeyrolles, producteurs, chambre d'hôtes, bureau de Riom-ès-Montagnes ; Gîtes de France : gîtes.
-- La communauté de communes du Pays Gentiane : France Services, CLIC, Relais petite enfance, déchetterie, transport à la demande ; l'annuaire de l'éducation : écoles et collège ; Santé.fr : pharmacie ; Service-Public : gendarmerie.
+- La communauté de communes du Pays Gentiane : France Services, CLIC, Relais petite enfance, déchetterie, transport à la demande ; l'annuaire de l'éducation : écoles et collège ; la Région Auvergne-Rhône-Alpes : transport scolaire ; Santé.fr : pharmacie ; Service-Public : gendarmerie.
 
 ## À confirmer avec la mairie
 
