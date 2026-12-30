@@ -386,7 +386,7 @@ time { font-variant-numeric: tabular-nums; }
 .saisons-lieu { font-size: .95rem; color: rgba(255, 255, 255, .88); }
 .saisons-lieu strong { display: block; font-family: var(--police-titre); font-size: 1.4rem; line-height: 1.15; color: #CFE37F; }
 .saisons-lieu--haut { left: calc(38.4% + 14px); top: calc(22% + 14px); }
-.saisons-lieu--bas { left: 0; top: calc(74% + 10px); }
+.saisons-lieu--bas { left: 12px; top: calc(74% + 10px); }
 .saisons-mois { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); margin-top: 10px; padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, .28); font-size: .82rem; text-align: center; color: rgba(255, 255, 255, .84); }
 .saisons-mois-court { display: none; }
 @media (max-width: 560px) {
@@ -395,8 +395,8 @@ time { font-variant-numeric: tabular-nums; }
   .saisons-etape { font-size: .92rem; } .saisons-lieu { font-size: .86rem; } .saisons-lieu strong { font-size: 1.2rem; }
   .saisons-etape--montade { right: calc(62.5% + 12px); } .saisons-etape--devalade { left: calc(74.8% + 11px); }
 }
-@media (max-width: 380px) { .saisons-etape--devalade { white-space: normal; width: min-content; } }
-@media (max-width: 350px) { .saisons-lieu--haut { left: calc(38.4% + 8px); font-size: .78rem; } }
+@media (max-width: 440px) { .saisons-etape--devalade { white-space: normal; width: min-content; } }
+@media (max-width: 350px) { .saisons-etape { font-size: .82rem; } .saisons-lieu--haut { left: calc(38.4% + 8px); font-size: .78rem; } }
 
 /* ---------- Cartes ---------- */
 .carte { position: relative; background: var(--surface); border: 1px solid var(--ligne); border-radius: var(--rayon); box-shadow: var(--ombre); }
