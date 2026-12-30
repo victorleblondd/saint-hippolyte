@@ -593,11 +593,11 @@ dl.horaires .mention-jour { display: block; font-size: .85em; font-weight: 400; 
 .urgences li { margin: 0; }
 .urgences a { height: 100%; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 12px; background: var(--alerte-pale); color: var(--encre); text-decoration: none; font-weight: 600; line-height: 1.3; }
 .urgences a:hover { box-shadow: inset 0 0 0 2px var(--alerte); }
-.urgence-numero { font-family: var(--police-titre); font-size: 1.9rem; font-weight: 700; color: var(--alerte); min-width: 2.4ch; font-variant-numeric: tabular-nums; }
-@media (max-width: 760px) { .urgences { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.urgence-numero { font-family: var(--police-titre); font-size: 1.9rem; font-weight: 700; color: var(--alerte); flex: none; min-width: 2.4ch; font-variant-numeric: tabular-nums; }
+@media (max-width: 900px) { .urgences { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .urgences a > span:last-child { min-width: 0; white-space: normal; }
 /* Très petits écrans : le numéro au-dessus du libellé, pour que « Gendarmerie » tienne à 320 px */
-@media (max-width: 400px) { .urgences a { flex-direction: column; align-items: flex-start; gap: 2px; padding: 10px 14px; } }
+@media (max-width: 440px) { .urgences a { flex-direction: column; align-items: flex-start; gap: 2px; padding: 10px 14px; } }
 
 .liste-documents { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .liste-documents li { margin: 0; }
