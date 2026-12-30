@@ -644,7 +644,7 @@ dl.horaires .mention-jour { display: block; font-size: .85em; font-weight: 400; 
   .profil-nom { font-size: .8rem; } .profil-nom--suc { right: calc(52.9% + 7px); white-space: normal; text-align: right; }
   .profil-nom--depart { top: calc(85.6% + 9px); }
 }
-@media (max-width: 400px) { .profil-nom--font { max-width: 4.6em; white-space: normal; top: calc(25.6% - 24px); left: calc(56.4% + 13px); } }
+@media (max-width: 400px) { .profil-nom--font { max-width: 4.6em; white-space: normal; top: calc(25.6% - 32px); left: calc(56.4% + 14px); } }
 
 /* ---------- Élus ---------- */
 .carte-elu { display: flex; flex-direction: column; gap: 6px; }
